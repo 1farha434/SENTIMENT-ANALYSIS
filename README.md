@@ -17,5 +17,4 @@ Customer support – Helps detect negative feedback quickly to improve service.
 Marketing and business strategy – Used to understand customer satisfaction and improve decision-making.
 Entertainment industry – Used to analyze audience reactions to movies, shows, and trailers.
 
-OUTPUT
-<img width="1920" height="1020" alt="Image" src="https://github.com/user-attachments/assets/461baa24-64a3-4e9f-a678-ceb5f3348f7a" />
+
